@@ -1,10 +1,9 @@
-from personagem import Personagem
+from .personagem import Personagem
 
-class Guerreiro(Personagem):
-    def __init__(self, nome):
-        super().__init__(nome, 180, 14, 60, 20, 22, 8)
+class Mago(Personagem):
+    def __init__(self, nome):                
+        super().__init__(nome, 85, 12, 120, 25, 32, 2)
   
-    
 
     def __str__(self):
         return (

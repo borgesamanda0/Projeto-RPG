@@ -1,4 +1,4 @@
-from pocoes import pocao_cura, pocao_mana
+from .pocoes import pocao_cura, pocao_mana
 
 cura = pocao_cura
 mana = pocao_mana

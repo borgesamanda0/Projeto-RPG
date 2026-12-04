@@ -1,4 +1,4 @@
-from personagem import Personagem
+from .personagem import Personagem
 
 class Clerigo(Personagem):
     def __init__(self, nome):
