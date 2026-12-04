@@ -1,0 +1,17 @@
+{ 
+    "telemetry.feedback.enabled": false,
+    "telemetry.editStats.details.enabled": false,
+    "telemetry.editStats.enabled": false,   
+    
+    "tombi.semanticTokens.comments.enabled": true,
+    "tombi.semanticTokens.strings.enabled": true,
+    "[toml]": {
+        "editor.defaultFormatter": "tombi-toml.tombi",
+        "editor.formatOnSave": true
+    },
+    
+    "python.useEnvironmentsExtension": true,
+    "python.languageServer": "None",
+    "basedpyright.analysis.diagnosticMode": "workspace", 
+    
+}
