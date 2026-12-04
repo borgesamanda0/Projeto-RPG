@@ -1,6 +1,6 @@
 from typing import override
 
-from .pocoes import pocao_cura, pocao_mana
+from model.pocoes import pocao_cura, pocao_mana
 
 cura = pocao_cura
 mana = pocao_mana
@@ -17,7 +17,7 @@ class Personagem():
         self._ataque_especial = ataque_especial
         self._defesa: int = defesa
 
-    def ataque_normal(self) -> str:
+    def ataque_normal(self):
         return self._ataque_normal
 
     def __ataque_especial_uso_mana(self) -> bool:
@@ -28,7 +28,7 @@ class Personagem():
         print("Falha ao atacar. Mana insuficiente.")
         return False
 
-    def ataque_especial(self) -> int:
+    def ataque_especial(self):
         if self.__ataque_especial_uso_mana():
             return self._ataque_especial
         
@@ -37,10 +37,10 @@ class Personagem():
     def recebe_ataque_normal(self, inimigo: Personagem) -> None:
         self._vida_atual = max(0, self._vida_atual - (inimigo._ataque_normal - self._defesa))
 
-    def recebe_ataque_especial(self, inimigo):
+    def recebe_ataque_especial(self, inimigo: Personagem) -> None:
         self._vida_atual = max(0, self._vida_atual - (inimigo._ataque_especial - self._defesa))
 
-    def personagem_vivo(self):
+    def personagem_vivo(self) -> bool:
         return self._vida_atual > 0
 
     def usar_pocao_vida(self, cura):
